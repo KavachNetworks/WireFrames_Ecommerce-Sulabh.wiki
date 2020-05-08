@@ -6,7 +6,7 @@
 This Page Describes the Details for Index Page of WireFrame Of E-Commerce Website
 
 
-The Page is Divided Into 3 Area
+The Page is Divided Into 3 Area :
 
 * Area 1 
 * Area 2
@@ -20,13 +20,13 @@ Area 1:
 
 Area 2:
 
-* This area will be the navbar of our Website.
+* This area will be the nav-bar of our Website.
 
 * It will contains Home About Services Contact Us as a link.
 
 Area 3 :
 
-* It is the body of Our Webpage.
+* It is the body of Our Web page.
 
 * It will contain two divisions :
 
