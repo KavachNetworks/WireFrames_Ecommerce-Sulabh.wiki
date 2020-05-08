@@ -6,7 +6,7 @@
 This Page Describes the Details for Index Page of WireFrame Of E-Commerce Website
 
 
-The Page is Divided Into 3 Area :
+The Page is Divided Into 3 Areas :
 
 * Area 1 
 * Area 2
