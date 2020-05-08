@@ -33,6 +33,7 @@ Area 3 :
      1. It will contain all the Categories of the Product we offer.
 
      2.  It will contain a carousel  that will display a big image displaying offers to products.
+         It also contain a Shop now button .
 
 
 
